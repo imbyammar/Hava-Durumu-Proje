@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood & Hava Durumu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bugün Ne Yapsam? 🌤️</h1>
+        <p>Şehrini seç, hava durumuna göre sana günün tavsiyesini verelim!</p>
+
+        <div class="input-group">
+            <select id="citySelector">
+                <option value="istanbul">İstanbul</option>
+                <option value="ankara">Ankara</option>
+                <option value="izmir">İzmir</option>
+                <option value="antalya">Antalya</option>
+                <option value="erzurum">Erzurum</option>
+            </select>
+            <button onclick="getRecommendation()">Tavsiye Getir</button>
+        </div>
+
+        <div id="resultCard" class="result-card hidden">
+            <h2 id="weatherStatus">Hava Durumu...</h2>
+            <div class="emoji" id="weatherIcon">🤔</div>
+            <p id="recommendationText">Tavsiye bekleniyor...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
